@@ -71,4 +71,4 @@ seed.py         demo data
 
 `main` (protected, demo-ready) ← `develop` ← `feature/<jira-key>-short-name`.
 Open a pull request into `develop`, get one review, then merge. Commit messages start
-with the Jira key, e.g. `SW-12 Add duplicate detection`, so Jira links commits to issues.
+with the Jira key, e.g. `SW-12 Add duplicate detection`, so Jira links commits to issues
