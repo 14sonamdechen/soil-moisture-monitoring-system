@@ -78,7 +78,7 @@ CREATE TABLE reading (
     message_id      VARCHAR(64) NOT NULL UNIQUE,
     recorded_at     DATETIME NOT NULL,
     received_at     DATETIME NOT NULL,
-    raw_value       INT NOT NULL,
+    raw_value       INT NOT NULL CHECK,(raw_value BETWEEN 0 AND 4095), 
     moisture_pct    DECIMAL(5,2) NOT NULL CHECK (moisture_pct BETWEEN 0 AND 100),
     status          ENUM('Dry','Normal','Wet') NOT NULL,
     calibration_id  INT NOT NULL,
