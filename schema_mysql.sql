@@ -43,7 +43,7 @@ CREATE TABLE sensor (
     UNIQUE (device_id, channel),
     FOREIGN KEY (device_id) REFERENCES device(device_id)
 );
-
+--stores versioned calibration settings for each sensors
 CREATE TABLE calibration (
     calibration_id  INT AUTO_INCREMENT PRIMARY KEY,
     sensor_id       VARCHAR(40) NOT NULL,
